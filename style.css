@@ -1,0 +1,68 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+.container { max-width: 500px; margin: 40px auto; font-family: system-ui; padding: 20px; }
+.input-row { display: flex; gap: 8px; margin-bottom: 20px; }
+.input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem; }
+.btn-add { padding: 10px 20px; background: #4CAF50; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; }
+.todo-item { display: flex; align-items: center; padding: 10px; border-bottom: 1px solid #eee; gap: 10px; }
+.todo-title { flex: 1; }
+.todo-done { text-decoration: line-through; color: #888; }
+.btn-delete { background: #e53e3e; color: white; border: none; border-radius: 4px; padding: 5px 10px; cursor: pointer; }
+.count { text-align: center; color: #888; margin-top: 16px; font-size: 0.9rem; }
+
+.btn-theme {
+  padding: 10px 14px;
+  background: #111827;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.15s ease, transform 0.08s ease;
+  margin-left: 8px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.05);
+}
+
+.btn-theme:hover {
+  background: #0b1220;
+  transform: translateY(-1px);
+}
+
+.btn-theme:active {
+  transform: translateY(0);
+}
+
+.btn-theme:focus {
+  outline: 2px solid rgba(99,102,241,0.25);
+  outline-offset: 2px;
+}
+
+
+.container.light {
+  background: #ffffff;
+  color: #111827;
+}
+
+.container.dark {
+  background: #0b1220;
+  color: #e5e7eb;
+}
+
+.container.light .input,
+.container.light .todo-title,
+.container.light .category,
+.container.light .count {
+  color: inherit;
+  background: #ffffff;
+}
+
+.container.dark .input,
+.container.dark .todo-title,
+.container.dark .category,
+.container.dark .count {
+  color: inherit;
+  background: transparent;
+  border-color: #2b3440;
+}
