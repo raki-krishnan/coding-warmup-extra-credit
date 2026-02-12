@@ -2,6 +2,21 @@
 
 A Jac client-side application with React support.
 
+
+# About Me
+
+My name is Raki Krishnan, UMID is 46304841
+
+
+# My Feature
+
+The feature I added was a dark/light mode toggle button. When clicked, the theme of the site changes between light and dark mode. 
+
+The code is located in the return statement of main.jac, an addition of a theme feature in the app definition. In the html definition of the app container and also the dark/light mode button element, the styling is affected by the toggled theme.
+
+In the css, we have custom styles defined for the light and dark container, and the light and dark button.
+
+
 ## Project Structure
 
 ```
